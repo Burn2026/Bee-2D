@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "dcenter-66519"
+  },
+  "targets": {
+    "dcenter-66519": {
+      "hosting": {
+        "usersite": [
+          "bee2dmyanmar"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
